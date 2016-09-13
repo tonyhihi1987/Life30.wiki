@@ -2,9 +2,9 @@
 
 ## AlmTools Overview
 
-AlmTools application allows the plc portal client application to receive some data refreshed  every 30 minutes... 
+AlmTools application allows the plc portal client application to receive data refreshed  every 30 minutes... 
 
-It contains some "daemons" launched by scheduler application which transfer data from  management tools to sql server database or directly to mongo database.
+It contains "daemons" launched by scheduler application which transfer data from  management tools to sql server database or directly to mongo database.
 
 ApiDatabuilder translate sql data to mongo database.
 
@@ -12,7 +12,7 @@ Admin Utilities contains many tools to administrate (deploy,compare...) all daem
 
 ### Schema :
 
-<img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/Archi/Archi.jpg>
+<img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/Archi/Archi.jpg">
 
 ## Management Tools
 
@@ -27,6 +27,7 @@ Admin Utilities contains many tools to administrate (deploy,compare...) all daem
  - Features
 
 ## <img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/Jama.png"width="32">Jama
+
 * Description
    Jama is a web application for managing the development of new technology products
 
@@ -46,7 +47,7 @@ HP is a quality management software solution offers requirements management, tes
  - Test Case Instance
  - Tests Cases
 
-### Utp
+## <img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/Utp.gif"width="32">UTP
 * Description
 
 Utp is a bug tracking system, an incident management system and platform management system
