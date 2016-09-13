@@ -12,7 +12,7 @@ Admin Utilities contains many tools to administrate (deploy,compare...) all daem
 
 ### Schema :
 
-<img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/Archi/archi.png
+<img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/Archi/Archi.jpg>
 
 ## Management Tools
 
