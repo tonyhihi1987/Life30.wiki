@@ -4,11 +4,19 @@
 
 AlmTools application allows the plc portal client application to receive some data refreshed  every 30 minutes... 
 
-It contains some "daemons" launched by scheduler application which transfer data from  management tools to a mongo database.
+It contains some "daemons" launched by scheduler application which transfer data from  management tools to sql server database or directly to mongo database.
+
+ApiDatabuilder translate sql data to mongo database.
+
+Admin Utilities contains many tools to administrate (deploy,compare...) all daemons.
+
+### Schema :
+
+<img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/Archi/archi.png
 
 ## Management Tools
 
-### Jira
+## <img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/Jira.png"width="32">Jira
 * Description
 
     Jira is a bug tracking system, an incident management system and project management system
@@ -17,10 +25,9 @@ It contains some "daemons" launched by scheduler application which transfer data
  - Use Case Integration Step
  - Defect
  - Features
-![zzz](\\VMSPFSFSIR19\processtools-sh\Daemons\AlmTools Presentation\Pics\Jama.png)
-### Jama
-* Description
 
+## <img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/Jama.png"width="32">Jama
+* Description
    Jama is a web application for managing the development of new technology products
 
 * Entities
@@ -30,7 +37,7 @@ It contains some "daemons" launched by scheduler application which transfer data
  - Performance Indicator
  - Test Cases Definition 
 
-### Hp
+## <img src="https://github.com/tonyhihi1987/Life30/blob/master/Pics/HP.png"width="32">Hp
 * Description
 
 HP is a quality management software solution offers requirements management, test management and business process testing for IT and application environments
@@ -39,14 +46,41 @@ HP is a quality management software solution offers requirements management, tes
  - Test Case Instance
  - Tests Cases
 
-### Hp
+### Utp
 * Description
 
-HP is a quality management software solution offers requirements management, test management and business process testing for IT and application environments
+Utp is a bug tracking system, an incident management system and platform management system
 
 * Entities
- - Test Case Instance
- - Tests Cases
+ - Defect
+
+### Klocwork
+* Description
+
+Klocwork is a Jenkins application which provide jobs results.
+
+* Entities
+ - KlocworkIssue
+
+### Hsdes
+* Description
+
+Hsdes is a Jenkins application which provide jobs results.
+
+* Entities
+ - Defect
+
+### Ldap
+* Description
+
+Utp is a bug tracking system, an incident management system and platform management system
+
+* Entities
+ - Defect
+
+
+
+
 
 
 
