@@ -17,11 +17,11 @@ It contains some "daemons" launched by scheduler application which transfer data
  - Use Case Integration Step
  - Defect
  - Features
-
+![zzz](\\VMSPFSFSIR19\processtools-sh\Daemons\AlmTools Presentation\Pics\Jama.png)
 ### Jama
 * Description
 
-    Jama is a bug tracking system, an incident management system and project management system
+   Jama is a web application for managing the development of new technology products
 
 * Entities
  - Use Case Integration Step
@@ -30,14 +30,23 @@ It contains some "daemons" launched by scheduler application which transfer data
  - Performance Indicator
  - Test Cases Definition 
 
-### Jama
+### Hp
 * Description
 
-    Jama is a bug tracking system, an incident management system and project management system
+HP is a quality management software solution offers requirements management, test management and business process testing for IT and application environments
 
 * Entities
- - Use Case Integration Step
- - Products Functionnal Requirement
- - Workspace
- - Performance Indicator
- - Test Cases Definition 
+ - Test Case Instance
+ - Tests Cases
+
+### Hp
+* Description
+
+HP is a quality management software solution offers requirements management, test management and business process testing for IT and application environments
+
+* Entities
+ - Test Case Instance
+ - Tests Cases
+
+
+
